@@ -1,0 +1,9 @@
+/* Full page blur */
+html {
+  filter: blur(6px) saturate(1.1) !important;
+}
+
+/* Keep cursor + selection usable */
+body {
+  cursor: default !important;
+}
