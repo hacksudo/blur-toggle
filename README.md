@@ -41,8 +41,8 @@ No data is collected or transmitted.
 2. Go to: `about:debugging#/runtime/this-firefox`
 3. Click **Load Temporary Add-on**
 4. Select `manifest.json`
-5. Done
-
+6. right click on addon and do pin to toolbar
+7. Done
 ---
 
 ## 🔐 Privacy
